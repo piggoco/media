@@ -1,0 +1,31 @@
+# 2026-W49-07 · Facebook karusell · Säljtips-karusell (Test, post 3) · "Sista veckorna före jul: 4 tips till säljarna"
+type: carousel
+format: post
+output: out/W49/2026-W49-07-fb-karusell
+counter: false
+sound: none
+slides:
+  - background: { image: "media:bakgrund/julkort-gran.jpg", overlay: 0.55 }
+    texts:
+      - { text: "Sista veckorna före jul", style: headline }
+      - { text: "4 tips till säljarna", style: highlight }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg", overlay: 0.6 }
+    texts:
+      - { text: "1. Dela webbshoppen i familjechatten", style: title }
+      - { text: "Ett meddelande med länken når fler än du tror.", style: body }
+  - background: { image: "media:bakgrund/buss-interior.jpg", overlay: 0.6 }
+    texts:
+      - { text: "2. Säg vad pengarna ska till", style: title }
+      - { text: "Klassresan, cupen eller lägret. Folk köper hellre när de vet.", style: body }
+  - background: { image: "media:bakgrund/julklappar-golv.jpg", overlay: 0.6 }
+    texts:
+      - { text: "3. Föreslå en julklapp", style: title }
+      - { text: "Ljus till läraren, olivolja till morfar. Gör det lätt att välja.", style: body }
+  - background: { image: "media:bakgrund/julgran-kulor.jpg", overlay: 0.6 }
+    texts:
+      - { text: "4. Påminn en gång till", style: title }
+      - { text: "Ett vänligt meddelande veckan före jul räcker.", style: body }
+  - endcard: true
+    texts:
+      - { text: "Kunderna swishar", style: title }
+      - { text: "Pengarna går direkt till gruppens konto", style: pill }

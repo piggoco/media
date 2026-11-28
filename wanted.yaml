@@ -490,6 +490,7 @@ images:
     credit: "Foto: Hamideh Jafari / Unsplash"
     license: Unsplash License
     people: none
+    review: "OK – pepparkakor (granar) på mjölat bord, tydligt jul, inga personer (W49-08)"
 
   - file: bakgrund/blockljus-eukalyptus.jpg
     url: https://images.unsplash.com/photo-1613068431228-8cb6a1e92573?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
@@ -497,4 +498,5 @@ images:
     page: https://unsplash.com/photos/e7cDMN6f0gs
     credit: "Foto: Claudio Schwarz / Unsplash"
     license: Unsplash License
-    people: none
+    people: unrecognisable
+    review: "OK – tända blockljus; suddig mörk siluett i bakgrunden, ej identifierbar (W49-08)"

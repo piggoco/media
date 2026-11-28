@@ -1,0 +1,47 @@
+# 2026-W49-04 · Instagram Reel · Sortiment-reel (native, elevvinkel) · "Julklappar under 160 kr"
+type: video
+format: reel
+native: true
+output: out/W49/2026-W49-04-ig-reel.mp4
+transition: fade
+sound: { ig: "väljs vid schemaläggning", search: "christmas pop" }
+scenes:
+  - duration: 2.8
+    background: { image: "media:bakgrund/julklappar-golv.jpg" }
+    texts:
+      - { text: "Julklappar under 160 kr", size: 1.7 }
+      - { text: "som fyller studentkassan", size: 1.3 }
+  - duration: 3.0
+    background: { image: "assets/media/w49/herrgardsljus-reel.jpg", zoom: false }
+    position: top   # texten ovanför produkten
+    texts:
+      - { text: "Ljus till mentorn", size: 1.5 }
+      - { text: "60–75 kr till kassan", size: 1.2 }
+  - duration: 3.0
+    background: { image: "assets/media/w49/tryfflar-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "Tryfflar till den som älskar godis", size: 1.5 }
+      - { text: "60–75 kr till kassan", size: 1.2 }
+  - duration: 3.0
+    background: { image: "assets/media/w49/olivolja-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "Olivolja till den som lagar maten", size: 1.5 }
+      - { text: "64–80 kr till kassan", size: 1.2 }
+  - duration: 3.0
+    background: { image: "assets/media/w49/mandelskorpor-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "Mandelskorpor till fikat hos mormor", size: 1.5 }
+      - { text: "64–80 kr till kassan", size: 1.2 }
+  - duration: 3.0
+    background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "Upp till 50 % går till kassan", size: 1.5 }
+      - { text: "Ingen startkostnad", size: 1.2 }
+  - duration: 3.0
+    endcard: true
+    texts:
+      - { text: "Sälj julklapparna själva", style: title }
+      - { text: "Fyll kassan med Piggo", style: pill }

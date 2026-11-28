@@ -1,0 +1,47 @@
+# 2026-W49-02 · TikTok · Skol-slideshow (Vinnare, ny vinkel: välj din skola) · "Vilken skola skulle du välja?"
+# Hela skolfoton som komposit (06 Spec rules), text överst ovanför fotot. Krediter i bild. Inga personer.
+# Morgontest 07.00 (05: skolbildspelen på morgonen 8–12/10 fick 12 578–27 316).
+type: carousel
+format: reel
+native: true
+output: out/W49/2026-W49-02-tiktok
+sound: auto
+slides:
+  - background: { image: "assets/media/w49/spyken-reel.jpg", zoom: false }
+    position: top   # fotot är poängen – texten ovanför
+    texts:
+      - { text: "Vilken skola skulle du välja?", size: 1.7 }
+      - { text: "1. Spyken, Lund", size: 1.3 }
+  - background: { image: "assets/media/w49/kungsholmen-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "2. Kungsholmens gymnasium", size: 1.5 }
+      - { text: "Stockholm", size: 1.2 }
+  - background: { image: "assets/media/w49/hvitfeldtska-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "3. Hvitfeldtska", size: 1.5 }
+      - { text: "Göteborg", size: 1.2 }
+  - background: { image: "assets/media/w49/ostrareal-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "4. Östra Real", size: 1.5 }
+      - { text: "Stockholm", size: 1.2 }
+  - background: { image: "assets/media/w49/rudbeckianska-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "5. Rudbeckianska", size: 1.5 }
+      - { text: "Västerås", size: 1.2 }
+  - background: { image: "assets/media/w49/linkoping-reel.jpg", zoom: false }
+    position: top
+    texts:
+      - { text: "6. Katedralskolan", size: 1.5 }
+      - { text: "Linköping (foto från 1915)", size: 1.2 }
+  - background: { image: "media:bakgrund/klassrum-stol.jpg" }
+    texts:
+      - { text: "Vilken siffra blev det?", size: 1.8 }
+      - { text: "Skriv den i kommentarerna", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Ska ni ha en maxad student?", style: title }
+      - { text: "Fyll kassan med Piggo", style: pill }

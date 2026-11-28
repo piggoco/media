@@ -1,0 +1,11 @@
+# 2026-W49-06 · Facebook bild · Omdöme/resultat (Test, post 1) · "4,6 av 5 på Trustpilot"
+# Endast Trustpilot-betyget (01) – inga kundcitat eller gruppnamn utan samtycke.
+type: image
+format: square
+output: out/W49/2026-W49-06-fb.png
+sound: none
+background: purple
+texts:
+  - { text: "4,6 av 5", style: big-number }
+  - { text: "på Trustpilot", style: title }
+  - { text: "Ni lägger inte ut en krona", style: highlight, size: 0.85 }
