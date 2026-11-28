@@ -8,7 +8,7 @@ slides:
   - background: { image: "media:bakgrund/julkort-gran.jpg", overlay: 0.55 }
     texts:
       - { text: "Sista veckorna före jul", style: headline }
-      - { text: "4 tips till säljarna", style: highlight }
+      - { text: "Fyra tips till säljarna", style: highlight }
   - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg", overlay: 0.6 }
     texts:
       - { text: "1. Dela webbshoppen i familjechatten", style: title }

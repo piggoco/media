@@ -1,5 +1,7 @@
 # W49 – utkast för granskning (veckorutin 2026-11-28)
 
+**Ändrat 2026-11-28 (granskning):** tal upp till tolv skrivs med bokstäver – W49-05 (Tre/Fyra/Åtta var) och W49-07 (Fyra tips) omrenderade. Numrering i listor och omröstningar (1., 2. …, ”svara med siffror”), betyg (4,6 av 5), procent, priser och produktnamn (2-pack) behåller siffror.
+
 **Status 2026-11-28:** 8 idéer, 10 nya inlägg (mån 30/11 – sön 6/12), alla renderade som utkast. Utöver dem går LinkedIn W48-08 redan mån 30/11 07.30 (schemalagd). **Inget nytt är skapat i Metricool.** Väntar på granskning (steg 4). Specar: piggoco/media `drafts/2026-W49/` (commit afb9e30). Renderingar: renderer `out/W49/` (byggs om med `compose.py` + `render.py --sheet`). Nya bakgrunder: `bakgrund/pepparkakor-bricka.jpg`, `bakgrund/blockljus-eukalyptus.jpg` (commit f9c6597).
 
 ## Veckorapport (analys 21–27 nov, data hämtad 28/11 ca 08.50)
@@ -151,6 +153,7 @@ Läs mer: https://piggo.se/?utm_source=facebook&utm_medium=organic&utm_campaign=
 **Text (FB):** Säljer klassen eller laget just nu? Här är fyra tips till de sista veckorna före jul 🎄 Dela gärna i föräldragruppen!
 
 #julförsäljning #klasskassa #lagkassa
+**Bilder (text):** ”Sista veckorna före jul / Fyra tips till säljarna” → fyra numrerade tips → slutbild ”Kunderna swishar”
 **Alt-text:** Karusell med fyra säljtips: dela webbshoppen i familjechatten, säg vad pengarna ska till, föreslå en julklapp, påminn en gång till. Sista bilden: kunderna swishar och pengarna går direkt till gruppens konto.
 **Ljud:** inget (FB)
 **CTA:** dela i föräldragruppen
@@ -171,13 +174,14 @@ Läs mer: https://piggo.se/?utm_source=facebook&utm_medium=organic&utm_campaign=
 ### 2026-W49-05 · lör 5/12 10.00 · [Konvertering] · Förtjänsten · Räkneexempel-karusell (Test, IG post 2)
 **Plattformar:** Instagram (karusell 4:5, 6 bilder)
 **Fil:** `2026-W49-05-ig-karusell/`
-**Caption (IG):** Hur mycket behöver var och en sälja? 🤔 Räknat på en klass med 25 elever: 4 var ger 100 sålda och 45 %, 8 var ger 200 sålda och 50 % till kassan 💜 Spara till säljstarten 📌 Länken finns i bion.
+**Caption (IG):** Hur mycket behöver var och en sälja? 🤔 Räknat på en klass med 25 elever: fyra var ger 100 sålda och 45 %, åtta var ger 200 sålda och 50 % till kassan 💜 Spara till säljstarten 📌 Länken finns i bion.
 
 #klasskassa #studentkassa #julförsäljning #klassresa #piggo
-**Alt-text:** Karusell: med 25 elever blir 3 var 75 sålda (klassen behåller 40 %), 4 var 100 sålda (45 %), 8 var 200 sålda (50 %). Alla får en egen webbshop, kunderna swishar och pengarna går direkt till klassens konto.
+**Alt-text:** Karusell: med 25 elever blir tre var 75 sålda (klassen behåller 40 %), fyra var 100 sålda (45 %), åtta var 200 sålda (50 %). Alla får en egen webbshop, kunderna swishar och pengarna går direkt till klassens konto.
 **Ljud:** inget (IG-karusell)
 **CTA:** länk i bion (utm_content=2026-W49-05)
 **Bilder:** Piggos grafik; Unsplash via piggoco/media: mobil-skrivbord-tra
+**Bilder (text):** ”Hur mycket behöver var och en sälja? / Räknat på en klass med 25 elever” → ”Tre var = 75 sålda / Klassen behåller 40 %” → ”Fyra var = 100 sålda / 45 %” → ”Åtta var = 200 sålda / 50 %” → ”Alla får en egen webbshop” → slutbild
 **Varför:** Räkneexempel är bästa klickformatet (LinkedIn); ny elevvinkel på nivåerna i 01. 25×3=75, 25×4=100, 25×8=200 (beräknat i kod).
 
 ### 2026-W49-08 · sön 6/12 18.00 · [Engagemang] · Skolliv & studenten · Omröstning (Revidera, revision post 2) – tidsaktuell

@@ -1,5 +1,5 @@
 # 2026-W49-05 · Instagram karusell · Räkneexempel-karusell (Test, IG post 2) · "Hur mycket behöver var och en sälja?"
-# Nivåer enligt 01: 40 % vid 1–99, 45 % vid 100–199, 50 % från 200. 25×3=75, 25×4=100, 25×8=200 (beräknat i kod).
+# Nivåer enligt 01: 40 % vid 1–99, 45 % vid 100–199, 50 % från 200. 25×3=75, 25×4=100, 25×8=200 (beräknat i kod). Tal upp till tolv skrivs med bokstäver.
 type: carousel
 format: post
 output: out/W49/2026-W49-05-ig-karusell
@@ -12,17 +12,17 @@ slides:
       - { text: "Räknat på en klass med 25 elever", style: highlight }
   - background: tint
     texts:
-      - { text: "3 var", style: big-number }
+      - { text: "Tre var", style: big-number }
       - { text: "= 75 sålda", style: title }
       - { text: "Klassen behåller 40 %", style: body }
   - background: tint
     texts:
-      - { text: "4 var", style: big-number }
+      - { text: "Fyra var", style: big-number }
       - { text: "= 100 sålda", style: title }
       - { text: "Klassen behåller 45 %", style: body }
   - background: tint
     texts:
-      - { text: "8 var", style: big-number }
+      - { text: "Åtta var", style: big-number }
       - { text: "= 200 sålda", style: title }
       - { text: "Klassen behåller 50 %", style: body }
   - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg", overlay: 0.6 }
