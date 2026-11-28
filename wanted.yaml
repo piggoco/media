@@ -481,3 +481,20 @@ images:
     license: Unsplash License
     people: none
     review: "OK – ljusslinga mot sommarhimmel, inga personer (W47-03)"
+
+  # --- 2026-W49 (idé 08: december i skolan topp eller flopp) ---
+  - file: bakgrund/pepparkakor-bricka.jpg
+    url: https://images.unsplash.com/photo-1642511842792-993e9b8cd0f8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    source: unsplash
+    page: https://unsplash.com/photos/Uob05epD1qg
+    credit: "Foto: Hamideh Jafari / Unsplash"
+    license: Unsplash License
+    people: none
+
+  - file: bakgrund/blockljus-eukalyptus.jpg
+    url: https://images.unsplash.com/photo-1613068431228-8cb6a1e92573?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    source: unsplash
+    page: https://unsplash.com/photos/e7cDMN6f0gs
+    credit: "Foto: Claudio Schwarz / Unsplash"
+    license: Unsplash License
+    people: none
