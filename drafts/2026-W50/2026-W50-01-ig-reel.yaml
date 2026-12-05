@@ -1,0 +1,39 @@
+# 2026-W50-01 · Instagram Reel · TikTok-lista som reel (native, fotoscener) · "Saker ALLA treor säger innan jullovet"
+type: video
+format: reel
+native: true
+output: out/W50/2026-W50-01-ig-reel.mp4
+transition: fade
+sound: { ig: "väljs vid schemaläggning", search: "funny pop" }
+scenes:
+  - duration: 2.6
+    background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "Saker ALLA treor säger innan jullovet", size: 1.7 }
+  - duration: 2.8
+    background: { image: "media:bakgrund/julgran-kulor.jpg" }
+    texts:
+      - { text: "Det här är vårt sista jullov på gymnasiet", size: 1.5 }
+  - duration: 2.8
+    background: { image: "media:bakgrund/konfetti-farg.jpg" }
+    texts:
+      - { text: "Vi MÅSTE bestämma flaktema nu", size: 1.5 }
+  - duration: 2.8
+    background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "Jag ska plugga på jullovet", size: 1.5 }
+      - { text: "(spoiler: nej)", size: 1.2 }
+  - duration: 2.8
+    background: { image: "media:bakgrund/julklappar-golv.jpg" }
+    texts:
+      - { text: "Jag har inte köpt en enda julklapp än", size: 1.5 }
+  - duration: 2.8
+    background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    texts:
+      - { text: "Snart jullov. Jag har koll.", size: 1.5 }
+      - { text: "(har ingen koll)", size: 1.2 }
+  - duration: 2.8
+    endcard: true
+    texts:
+      - { text: "Ska ni ha en maxad student?", style: title }
+      - { text: "Fyll kassan med Piggo", style: pill }

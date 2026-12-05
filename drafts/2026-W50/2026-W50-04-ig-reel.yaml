@@ -1,0 +1,42 @@
+# 2026-W50-04 · Instagram Reel · Studietips (Vinnare på IG Reels) · "Pluggat i timmar men minns ingenting?"
+# Nytt ämne: minnesknep inför sista proven före jullovet. Native etiketter på fotoscener, inga personer.
+type: video
+format: reel
+native: true
+output: out/W50/2026-W50-04-ig-reel.mp4
+transition: fade
+sound: { ig: "väljs vid schemaläggning", search: "lofi study" }
+scenes:
+  - duration: 2.6
+    background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "Pluggat i timmar men minns ingenting?", size: 1.7 }
+  - duration: 3.2
+    background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    texts:
+      - { text: "1. Testa dig själv", size: 1.5 }
+      - { text: "Stäng boken och skriv ner allt du minns", size: 1.2 }
+  - duration: 3.2
+    background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "2. Lite varje dag", size: 1.5 }
+      - { text: "Hellre 20 minuter i fem dagar än allt kvällen innan", size: 1.2 }
+  - duration: 3.2
+    background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "3. Förklara för någon annan", size: 1.5 }
+      - { text: "Kan du förklara det, kan du det", size: 1.2 }
+  - duration: 3.2
+    background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "4. Sov på det", size: 1.5 }
+      - { text: "Sömnen hjälper hjärnan att spara det du lärt dig", size: 1.2 }
+  - duration: 2.6
+    background: { image: "media:bakgrund/mugg-solljus.jpg" }
+    texts:
+      - { text: "Spara till nästa prov", size: 1.8 }
+  - duration: 2.6
+    endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

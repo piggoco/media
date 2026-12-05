@@ -1,0 +1,47 @@
+# 2026-W50-07 · LinkedIn dokument (PDF) · K3 Förr och nu (Kandidat → Test, post 1) · "Klassförsäljning förr och nu"
+# Bara kärnbudskap ur 01: ingen startkostnad, osålda beställs aldrig, egen webbshop, Swish direkt till gruppens konto, upp till 50 %, 4,6 av 5.
+# Inga konkurrentnamn – "förr" beskriver det gamla sättet generellt.
+type: carousel
+format: square
+output: out/W50/2026-W50-07-linkedin
+counter: true
+pdf: true
+sound: none
+slides:
+  - background: purple
+    texts:
+      - { text: "Klassförsäljning förr och nu", style: headline }
+      - { text: "Samma mål. Mycket mindre jobb.", style: highlight }
+  - &fn
+    background: tint
+    texts:
+      - { text: "Förr", style: pill, size: 0.9 }
+      - { text: "Kartonger i hallen och varor som ingen köpte", style: body }
+      - { text: "Nu", style: pill, size: 0.9, gap: 1.2 }
+      - { text: "Osålda produkter beställs aldrig", style: title }
+  - <<: *fn
+    texts:
+      - { text: "Förr", style: pill, size: 0.9 }
+      - { text: "Papperslistor som skickas runt i släkten", style: body }
+      - { text: "Nu", style: pill, size: 0.9, gap: 1.2 }
+      - { text: "Varje säljare får en egen webbshop att dela", style: title }
+  - <<: *fn
+    texts:
+      - { text: "Förr", style: pill, size: 0.9 }
+      - { text: "Kontanter i kuvert och betalningar att jaga", style: body }
+      - { text: "Nu", style: pill, size: 0.9, gap: 1.2 }
+      - { text: "Kunderna swishar, pengarna går direkt till gruppens konto", style: title }
+  - <<: *fn
+    texts:
+      - { text: "Förr", style: pill, size: 0.9 }
+      - { text: "Någon fick lägga ut pengar i förväg", style: body }
+      - { text: "Nu", style: pill, size: 0.9, gap: 1.2 }
+      - { text: "Ingen startkostnad och inga minimikrav", style: title }
+  - background: purple
+    texts:
+      - { text: "Upp till 50 %\ntill kassan", style: headline }
+      - { text: "4,6 av 5 på Trustpilot", style: highlight }
+  - endcard: true
+    texts:
+      - { text: "Starta på piggo.se", style: title }
+      - { text: "Länken finns i kommentaren", style: pill }

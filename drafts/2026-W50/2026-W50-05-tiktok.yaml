@@ -1,0 +1,33 @@
+# 2026-W50-05 · TikTok · Omröstning (Revidera, revision post 2 – native) · "Topp eller flopp? December i skolan" (Lucia-helgen, tidsaktuell)
+type: carousel
+format: reel
+native: true
+output: out/W50/2026-W50-05-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/julgran-kulor.jpg" }
+    texts:
+      - { text: "Topp eller flopp? December i skolan", size: 1.7 }
+  - background: { image: "media:bakgrund/blockljus-eukalyptus.jpg" }
+    texts:
+      - { text: "1. Luciatåg i aulan", size: 1.5 }
+  - background: { image: "media:bakgrund/pepparkakor-bricka.jpg" }
+    texts:
+      - { text: "2. Pepparkakor på lektionen", size: 1.5 }
+  - background: { image: "media:bakgrund/julklappar-golv.jpg" }
+    texts:
+      - { text: "3. Hemlig tomte i klassen", size: 1.5 }
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "4. Prov veckan före jullovet", size: 1.5 }
+  - background: { image: "media:bakgrund/ljusslinga-kvall.jpg" }
+    texts:
+      - { text: "5. Julavslutning i aulan", size: 1.5 }
+  - background: { image: "media:bakgrund/klassrum-stol.jpg" }
+    texts:
+      - { text: "Vilken är mest topp?", size: 1.8 }
+      - { text: "Svara med siffror", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

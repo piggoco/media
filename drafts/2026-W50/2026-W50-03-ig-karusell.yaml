@@ -1,0 +1,45 @@
+# 2026-W50-03 · Instagram-karusell 4:5 · K1 Per-produkt-förtjänst (Kandidat → Test, post 1) · "Så mycket ger EN sak till studentkassan"
+# Priser och "till kassan" exakt enligt 01-brand-voice.md (produktlistan 2 nov 2026). 25 × 8 = 200 → 50 % (nivåerna i 01).
+# Produktbilder aldrig som hook. Produkten ligger lågt i bilden, därför texten överst (position: top).
+type: carousel
+format: post
+native: true
+output: out/W50/2026-W50-03-ig-karusell
+sound: none   # IG-karusell: ingen musik i API:t
+slides:
+  - background: { image: "media:bakgrund/spargris-rosa-mork.jpg" }
+    position: 0.24   # undantag: texten ovanför spargrisen
+    texts:
+      - { text: "Så mycket ger EN sak till studentkassan", size: 1.36 }
+  - background: { image: "assets/media/w50/k1-herrgardsljus-post.jpg", zoom: false, overlay: 0 }
+    position: top   # produkten är poängen – texten ovanför
+    texts:
+      - { text: "Herrgårdsljus för 149 kr", size: 1.2 }
+      - { text: "60–75 kr till kassan", size: 1.04 }
+  - background: { image: "assets/media/w50/k1-olivolja-post.jpg", zoom: false, overlay: 0 }
+    position: top
+    texts:
+      - { text: "Olivolja för 159 kr", size: 1.2 }
+      - { text: "64–80 kr till kassan", size: 1.04 }
+  - background: { image: "assets/media/w50/k1-pepparmix-post.jpg", zoom: false, overlay: 0 }
+    position: top
+    texts:
+      - { text: "Vild Pepparmix för 199 kr", size: 1.2 }
+      - { text: "80–100 kr till kassan", size: 1.04 }
+  - background: { image: "assets/media/w50/k1-badrumskit-post.jpg", zoom: false, overlay: 0 }
+    position: top
+    texts:
+      - { text: "Häxan Badrumskit för 229 kr", size: 1.2 }
+      - { text: "92–115 kr till kassan", size: 1.04 }
+  - background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "25 säljare × 8 saker = 200 sålda", size: 1.2 }
+      - { text: "Då behåller klassen 50 %", size: 1.04 }
+  - background: { image: "media:bakgrund/klassrum-stol.jpg" }
+    texts:
+      - { text: "Vilken hade din släkt köpt?", size: 1.44 }
+      - { text: "Svara i kommentarerna", size: 0.96 }
+  - endcard: true
+    texts:
+      - { text: "Ska ni ha en maxad student?", style: title }
+      - { text: "Fyll kassan med Piggo", style: pill }
