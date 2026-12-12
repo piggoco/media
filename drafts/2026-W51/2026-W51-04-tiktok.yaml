@@ -1,0 +1,36 @@
+# 2026-W51-04 · TikTok · Studietips (Test på TikTok, post 3 – ny hook: POV) · "POV: provet är i morgon och du minns ingenting"
+# Samma fyra tips som IG-reelen (W51-04), som bildspel. Native etiketter, inga personer.
+type: carousel
+format: reel
+native: true
+output: out/W51/2026-W51-04-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "POV: provet är i morgon och du minns ingenting", size: 1.7 }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    texts:
+      - { text: "1. Testa dig själv", size: 1.5 }
+      - { text: "Stäng boken och skriv ner allt du minns", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "2. Lite varje dag", size: 1.5 }
+      - { text: "Hellre 20 minuter i fem dagar än allt kvällen innan", size: 1.2 }
+  - background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "3. Förklara för någon annan", size: 1.5 }
+      - { text: "Kan du förklara det, kan du det", size: 1.2 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "4. Sov på det", size: 1.5 }
+      - { text: "Sömnen hjälper hjärnan att spara det du lärt dig", size: 1.2 }
+  - background: { image: "media:bakgrund/mugg-solljus.jpg" }
+    position: upper   # undantag: texten ovanför muggen
+    texts:
+      - { text: "Spara till nästa prov", size: 1.8 }
+      - { text: "Vilket tips funkar för dig?", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

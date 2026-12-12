@@ -1,0 +1,74 @@
+# 2026-W51-05 · Instagram Reel · K5 Terminen i bilder (Kandidat → Test) · samma scener som TikTok-bildspelet, tyst spår (låt via API)
+type: video
+format: reel
+native: true
+output: out/W51/2026-W51-05-ig-reel.mp4
+transition: fade
+sound:
+  ig: väljs vid schemaläggning
+  search: nostalgic pop
+scenes:
+- background:
+    image: media:bakgrund/klassrum-stol.jpg
+  texts:
+  - text: Höstterminen på gymnasiet
+    size: 1.7
+  - text: en bild per månad
+    size: 1.3
+  duration: 2.6
+- background:
+    image: media:bakgrund/ljusslinga-gata-sommar.jpg
+  texts:
+  - text: Augusti
+    size: 1.2
+  - text: Nytt schema. Samma panik.
+    size: 1.5
+  duration: 2.9
+- background:
+    image: media:bakgrund/bokstapel-vit.jpg
+  texts:
+  - text: September
+    size: 1.2
+  - text: Första provet. Redan?
+    size: 1.5
+  duration: 2.9
+- background:
+    image: media:bakgrund/mugg-solljus.jpg
+  position: upper
+  texts:
+  - text: Oktober
+    size: 1.2
+  - text: Halva klassen är förkyld
+    size: 1.5
+  duration: 2.9
+- background:
+    image: media:bakgrund/vintergata-natt-sno.jpg
+  texts:
+  - text: November
+    size: 1.2
+  - text: Mörkt när du går hemifrån. Mörkt när du kommer hem.
+    size: 1.5
+  duration: 2.9
+- background:
+    image: media:bakgrund/julgran-narbild.jpg
+  texts:
+  - text: December
+    size: 1.2
+  - text: Ett prov kvar, sen jullov
+    size: 1.5
+  duration: 2.9
+- background:
+    image: media:bakgrund/skrivbord-kvall-bocker.jpg
+  texts:
+  - text: Vilken månad var värst?
+    size: 1.8
+  - text: Svara i kommentarerna
+    size: 1.2
+  duration: 2.6
+- endcard: true
+  texts:
+  - text: Hur blir våren?
+    style: title
+  - text: Fyll klasskassan med Piggo
+    style: pill
+  duration: 2.6

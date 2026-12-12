@@ -1,0 +1,50 @@
+# 2026-W51-08 · Facebook · Sortimentskarusell (Test, post 3) · "Det här säljer klassen eller laget i vår"
+# Priser och "gruppen behåller" exakt enligt 01-brand-voice.md (produktlistan 2 nov 2026) [KONTROLLERA på piggo.se/produkter].
+type: carousel
+format: post
+output: out/W51/2026-W51-08-fb-karusell
+counter: false
+sound: none
+slides:
+  - background: { image: "media:bakgrund/spargris-rosa-mork.jpg", overlay: 0.45 }
+    position: 0.30   # undantag: texten ovanför spargrisen
+    texts:
+      - { text: "Säljer ni något i vår?", style: headline }
+      - { text: "fem favoriter till klass- och lagkassan", style: body }
+  - &card
+    background: { image: "assets/media/w51/olivolja-post.jpg", overlay: 0, dark: false }
+    logo: false
+    decor: false
+    position: bottom   # texten under produktbilden
+    texts:
+      - { text: "Olivolja 750 ml · 159 kr", style: title, size: 0.9 }
+      - { text: "Gruppen behåller 64–80 kr", style: body, size: 0.9 }
+  - <<: *card
+    background: { image: "assets/media/w51/chilisalt-post.jpg", overlay: 0, dark: false }
+    texts:
+      - { text: "Havssalt Chili & Vitlök · 169 kr", style: title, size: 0.9 }
+      - { text: "Gruppen behåller 68–85 kr", style: body, size: 0.9 }
+  - <<: *card
+    background: { image: "assets/media/w51/mandelskorpor-post.jpg", overlay: 0, dark: false }
+    texts:
+      - { text: "2-pack Mandelskorpor · 159 kr", style: title, size: 0.9 }
+      - { text: "Gruppen behåller 64–80 kr", style: body, size: 0.9 }
+  - <<: *card
+    background: { image: "assets/media/w51/kokskit-post.jpg", overlay: 0, dark: false }
+    texts:
+      - { text: "Häxan Kökskit · 209 kr", style: title, size: 0.9 }
+      - { text: "Gruppen behåller 84–105 kr", style: body, size: 0.9 }
+  - <<: *card
+    background: { image: "assets/media/w51/badrumskit-post.jpg", overlay: 0, dark: false }
+    texts:
+      - { text: "Häxan Badrumskit · 229 kr", style: title, size: 0.9 }
+      - { text: "Gruppen behåller 92–115 kr", style: body, size: 0.9 }
+  - background: purple
+    texts:
+      - { text: "Upp till 50 %\ntill kassan", style: headline }
+      - { text: "Ingen startkostnad", style: highlight }
+      - { text: "4,6 av 5 på Trustpilot", style: body }
+  - endcard: true
+    texts:
+      - { text: "Starta på piggo.se", style: title }
+      - { text: "Hela sortimentet finns där", style: pill }
