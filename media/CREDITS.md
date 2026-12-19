@@ -57,3 +57,5 @@
 | bakgrund/ljusslinga-gata-sommar.jpg | unsplash | Foto: Giorgio Trovato / Unsplash | Unsplash License | none | https://unsplash.com/photos/e75PYAhhZRY |
 | bakgrund/pepparkakor-bricka.jpg | unsplash | Foto: Hamideh Jafari / Unsplash | Unsplash License | none | https://unsplash.com/photos/Uob05epD1qg |
 | bakgrund/blockljus-eukalyptus.jpg | unsplash | Foto: Claudio Schwarz / Unsplash | Unsplash License | unrecognisable | https://unsplash.com/photos/e7cDMN6f0gs |
+| bakgrund/julbord-dukat-ljus.jpg | unsplash | Foto: Dragon White Munthe / Unsplash | Unsplash License | none | https://unsplash.com/photos/IKGYHwbWhPQ |
+| bakgrund/anteckningsbok-penna-tra.jpg | unsplash | Foto: Kelly Sikkema / Unsplash | Unsplash License | none | https://unsplash.com/photos/8KTTE5274EQ |
