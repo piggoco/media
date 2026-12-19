@@ -1,0 +1,31 @@
+# 2026-W52-08 · Facebook karusell · Säljtips-karusell (Test, post 3) · från W51-07, "före jullovet" borttaget
+type: carousel
+format: post
+output: out/W52/2026-W52-08-fb-karusell
+counter: false
+sound: none
+slides:
+  - background: { image: "media:bakgrund/buss-interior.jpg", overlay: 0.55 }
+    texts:
+      - { text: "Försäljning i vår?", style: headline }
+      - { text: "Fyra saker att bestämma först", style: highlight }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg", overlay: 0.6 }
+    texts:
+      - { text: "1. Vad ska pengarna gå till?", style: title }
+      - { text: "Klassresan, cupen eller lägret. Ett tydligt mål säljer bäst.", style: body }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg", overlay: 0.6 }
+    texts:
+      - { text: "2. Vem håller i det?", style: title }
+      - { text: "En vuxen med BankID startar försäljningen.", style: body }
+  - background: { image: "media:bakgrund/klassrum-solljus.jpg", overlay: 0.6 }
+    texts:
+      - { text: "3. Hur länge ska ni sälja?", style: title }
+      - { text: "Sätt ett start- och slutdatum som alla känner till.", style: body }
+  - background: { image: "media:bakgrund/konfetti-farg.jpg", overlay: 0.6 }
+    texts:
+      - { text: "4. Vad är ert mål?", style: title }
+      - { text: "Från 200 sålda produkter behåller gruppen 50 %.", style: body }
+  - endcard: true
+    texts:
+      - { text: "Kunderna swishar", style: title }
+      - { text: "Pengarna går direkt till gruppens konto", style: pill }

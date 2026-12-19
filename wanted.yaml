@@ -505,6 +505,7 @@ images:
     url: https://images.unsplash.com/photo-1763463608554-1a1d7ec7147b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
     source: unsplash
     page: https://unsplash.com/photos/IKGYHwbWhPQ
+    review: "OK – dukat julbord med ljus och granbelysning, tydligt jul, inga personer (W52-03)"
     credit: "Foto: Dragon White Munthe / Unsplash"
     license: Unsplash License
     people: none
@@ -513,6 +514,7 @@ images:
     url: https://images.unsplash.com/photo-1654124803453-5bb8819e1524?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
     source: unsplash
     page: https://unsplash.com/photos/8KTTE5274EQ
+    review: "OK – tom anteckningsbok och penna på träbord, gott om plats för text, inga personer (W52-04)"
     credit: "Foto: Kelly Sikkema / Unsplash"
     license: Unsplash License
     people: none

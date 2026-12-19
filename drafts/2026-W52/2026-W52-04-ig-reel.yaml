@@ -1,0 +1,43 @@
+# 2026-W52-04 · Instagram Reel · Studietips (Vinnare) · plugga på jullovet
+# Nytt ämne ur 09 (jullovsplugg). Allmänna råd, inga siffror om effekt. Inga personer i bild.
+type: video
+format: reel
+native: true
+output: out/W52/2026-W52-04-ig-reel.mp4
+transition: fade
+sound: { ig: "väljs vid schemaläggning", search: "lofi study" }
+scenes:
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    duration: 2.6
+    texts:
+      - { text: "Plugga på lovet utan att förstöra lovet", size: 1.7 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "1. Ta helt ledigt först", size: 1.5 }
+      - { text: "Lovet är till för att vila", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "2. Välj ett enda ämne", size: 1.5 }
+      - { text: "Det du oroar dig mest för i januari", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "3. Sätt en timer på 25 minuter", size: 1.5 }
+      - { text: "Lägg mobilen i ett annat rum", size: 1.2 }
+  - background: { image: "media:bakgrund/mugg-solljus.jpg" }
+    position: upper   # undantag: texten ovanför muggen
+    duration: 3.2
+    texts:
+      - { text: "4. Gör det på förmiddagen", size: 1.5 }
+      - { text: "Sen är resten av dagen din", size: 1.2 }
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    duration: 2.6
+    texts:
+      - { text: "Spara till nästa pluggdag", size: 1.6 }
+  - endcard: true
+    duration: 2.6
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

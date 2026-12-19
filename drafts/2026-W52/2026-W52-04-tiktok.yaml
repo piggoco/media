@@ -1,0 +1,36 @@
+# 2026-W52-04 · TikTok · Studietips (Test på TikTok, post 3, POV-hook) · plugga på jullovet
+# Nytt ämne ur 09 (jullovsplugg). Allmänna råd, inga siffror om effekt. Inga personer i bild.
+type: carousel
+format: reel
+native: true
+output: out/W52/2026-W52-04-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "POV: du har lovat dig själv att plugga på jullovet", size: 1.7 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "1. Ta helt ledigt först", size: 1.5 }
+      - { text: "Lovet är till för att vila", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "2. Välj ett enda ämne", size: 1.5 }
+      - { text: "Det du oroar dig mest för i januari", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    texts:
+      - { text: "3. Sätt en timer på 25 minuter", size: 1.5 }
+      - { text: "Lägg mobilen i ett annat rum", size: 1.2 }
+  - background: { image: "media:bakgrund/mugg-solljus.jpg" }
+    position: upper   # undantag: texten ovanför muggen
+    texts:
+      - { text: "4. Gör det på förmiddagen", size: 1.5 }
+      - { text: "Sen är resten av dagen din", size: 1.2 }
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    texts:
+      - { text: "Spara till nästa pluggdag", size: 1.6 }
+      - { text: "Vilket ämne blir det?", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

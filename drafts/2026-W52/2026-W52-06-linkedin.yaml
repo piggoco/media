@@ -1,0 +1,10 @@
+# 2026-W52-06 · LinkedIn bild · Påstående-bild (Test, post 3) · från W51-06, aldrig publicerad
+type: image
+format: square
+output: out/W52/2026-W52-06-linkedin.png
+sound: none
+background: purple
+texts:
+  - { text: "Osålda produkter beställs aldrig.", style: headline }
+  - { text: "Ingen startkostnad och inga minimikrav", style: highlight, size: 0.9 }
+  - { text: "4,6 av 5 på Trustpilot", style: small }

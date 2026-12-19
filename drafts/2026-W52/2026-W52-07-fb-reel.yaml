@@ -1,0 +1,41 @@
+# 2026-W52-07 · Facebook-video · 3-stegs-förklaring (Test, post 2) · "Försäljning i vår? Så startar ni"
+# Bara kärnbudskap ur 01. Tyst spår (FB).
+type: video
+format: reel
+output: out/W52/2026-W52-07-fb-reel.mp4
+sound: none
+scenes:
+  - duration: 2.8
+    background: { image: "media:bakgrund/buss-interior.jpg", overlay: 0.55 }
+    texts:
+      - { text: "Klassresa eller cup i vår?", style: headline }
+      - { text: "Så fyller ni kassan i tre steg", style: highlight }
+  - duration: 3.4
+    background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg", overlay: 0.6 }
+    texts:
+      - { text: "Steg 1", style: pill }
+      - { text: "Starta på piggo.se", style: title }
+      - { text: "En vuxen med BankID startar försäljningen", style: body }
+  - duration: 3.4
+    background: purple
+    texts:
+      - { text: "Steg 2", style: pill }
+      - { text: "Dela webbshoppen", style: title }
+      - { text: "Varje säljare får en egen att skicka till släkt och vänner", style: body }
+  - duration: 3.4
+    background: { image: "media:bakgrund/konfetti-farg.jpg", overlay: 0.6 }
+    texts:
+      - { text: "Steg 3", style: pill }
+      - { text: "Kunderna swishar", style: title }
+      - { text: "Pengarna går direkt till gruppens konto", style: body }
+  - duration: 3.2
+    background: purple
+    texts:
+      - { text: "Upp till 50 %\ntill kassan", style: headline }
+      - { text: "Ingen startkostnad", style: highlight }
+      - { text: "Osålda produkter beställs aldrig", style: body }
+  - duration: 2.6
+    endcard: true
+    texts:
+      - { text: "Starta på piggo.se", style: title }
+      - { text: "4,6 av 5 på Trustpilot", style: pill }

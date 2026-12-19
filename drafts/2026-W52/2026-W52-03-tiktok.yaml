@@ -1,0 +1,37 @@
+# 2026-W52-03 · TikTok · Relaterbart student-slideshow (Behåll) · "POV: släkten frågar om skolan på julafton" – veckans tidsaktuella idé
+type: carousel
+format: reel
+native: true
+output: out/W52/2026-W52-03-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/julbord-dukat-ljus.jpg" }
+    texts:
+      - { text: "POV: släkten frågar om skolan på julafton", size: 1.7 }
+  - background: { image: "media:bakgrund/julgran-narbild.jpg" }
+    texts:
+      - { text: "”Vad ska du bli sen då?”", size: 1.5 }
+      - { text: "(ingen aning)", size: 1.2 }
+  - background: { image: "media:bakgrund/julklappar-golv.jpg" }
+    texts:
+      - { text: "”Hur går det i skolan?”", size: 1.5 }
+      - { text: "(det går)", size: 1.2 }
+  - background: { image: "media:bakgrund/pepparkakor-bricka.jpg" }
+    texts:
+      - { text: "”Är det inte studenten snart?”", size: 1.5 }
+      - { text: "(påminn mig inte)", size: 1.2 }
+  - background: { image: "media:bakgrund/vintergata-natt-sno.jpg" }
+    texts:
+      - { text: "”På min tid fick vi gå till skolan. I snöstorm.”", size: 1.5 }
+  - background: { image: "media:bakgrund/blockljus-eukalyptus.jpg" }
+    texts:
+      - { text: "”Säljer du något i år igen?”", size: 1.5 }
+      - { text: "(ja, och du ska köpa)", size: 1.2 }
+  - background: { image: "media:bakgrund/julgran-kulor.jpg" }
+    texts:
+      - { text: "Vilken fråga får du varje år?", size: 1.8 }
+      - { text: "Svara i kommentarerna", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Ska ni ha en maxad student?", style: title }
+      - { text: "Fyll kassan med Piggo", style: pill }
