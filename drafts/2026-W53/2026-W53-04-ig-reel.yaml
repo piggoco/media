@@ -1,0 +1,41 @@
+# 2026-W53-04 · Instagram Reel · Studietips (Vinnare på IG Reels) · komma igång efter jullovet (sista lovhelgen). Allmänna råd, inga siffror om effekt. Inga personer i bild.
+type: video
+format: reel
+native: true
+output: out/W53/2026-W53-04-ig-reel.mp4
+transition: fade
+sound: { ig: "väljs vid schemaläggning", search: "lofi study" }
+scenes:
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    duration: 2.6
+    texts:
+      - { text: "Så kommer du igång igen efter jullovet", size: 1.7 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "1. Vänd tillbaka dygnet i tid", size: 1.5 }
+      - { text: "Gå upp lite tidigare redan nu", size: 1.2 }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "2. Kolla schemat och provdatumen", size: 1.5 }
+      - { text: "Då slipper du överraskningar", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "3. Välj ett enda ämne", size: 1.5 }
+      - { text: "Det du oroar dig mest för i vår", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    duration: 3.2
+    texts:
+      - { text: "4. Sätt en timer på 25 minuter", size: 1.5 }
+      - { text: "Lägg mobilen i ett annat rum", size: 1.2 }
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    duration: 2.6
+    texts:
+      - { text: "Spara till söndagsångesten", size: 1.6 }
+  - endcard: true
+    duration: 2.6
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }

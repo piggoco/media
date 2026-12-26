@@ -1,0 +1,39 @@
+# 2026-W53-03 · TikTok · Relaterbart student-slideshow (Behåll) · "POV: dina nyårslöften inför vårterminen" – veckans tidsaktuella idé (nyår; trend "resolution carousels", New Engen 4/12)
+type: carousel
+format: reel
+native: true
+output: out/W53/2026-W53-03-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/konfetti-farg.jpg" }
+    texts:
+      - { text: "POV: dina nyårslöften inför vårterminen", size: 1.7 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "”Jag ska börja plugga i tid”", size: 1.5 }
+      - { text: "(håller till första provet)", size: 1.2 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "”Jag ska sluta scrolla i sängen”", size: 1.5 }
+      - { text: "(håller en natt)", size: 1.2 }
+  - background: { image: "media:bakgrund/idrottshall-tom.jpg" }
+    texts:
+      - { text: "”Jag ska träna mer”", size: 1.5 }
+      - { text: "(idrotten räknas väl?)", size: 1.2 }
+  - background: { image: "media:bakgrund/spargris-rosa-mork.jpg" }
+    position: 0.30   # undantag: texten ovanför nyckeln och spargrisen
+    texts:
+      - { text: "”Jag ska spara pengar”", size: 1.5 }
+      - { text: "(sen kom studentflaket)", size: 1.2 }
+  - background: { image: "media:bakgrund/klassrum-solljus.jpg" }
+    texts:
+      - { text: "”Vi ska fixa studentkassan i tid”", size: 1.5 }
+      - { text: "(den här gången på riktigt)", size: 1.2 }
+  - background: { image: "media:bakgrund/ljusslinga-kvall.jpg" }
+    texts:
+      - { text: "Vilket löfte bryter du först?", size: 1.8 }
+      - { text: "Svara i kommentarerna", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Ett löfte ni faktiskt kan hålla?", style: title }
+      - { text: "Fyll studentkassan med Piggo", style: pill }
