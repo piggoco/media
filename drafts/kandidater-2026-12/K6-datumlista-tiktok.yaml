@@ -1,0 +1,34 @@
+# K6 Datumlista att spara – mock-up (månadsrapport 2026-12). Bilder: Unsplash via piggoco/media (se media/CREDITS.md)
+type: carousel
+format: reel
+native: true
+output: out/K6-datumlista
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    texts:
+      - { text: "Datum du inte får missa i vår", size: 1.7 }
+      - { text: "spara så du har dem", size: 1.2 }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg" }
+    texts:
+      - { text: "7–14 januari", size: 1.5 }
+      - { text: "Anmälan till högskoleprovet", size: 1.2 }
+  - background: { image: "media:bakgrund/idrottshall-tom.jpg" }
+    texts:
+      - { text: "Vecka 7–10", size: 1.5 }
+      - { text: "Sportlov, beror på kommun", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "10 april", size: 1.5 }
+      - { text: "Högskoleprovet", size: 1.2 }
+  - background: { image: "media:bakgrund/konfetti-farg.jpg" }
+    texts:
+      - { text: "Juni", size: 1.5 }
+      - { text: "Studenten. Kolla din skolas datum", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "Vilket datum saknas?", size: 1.8 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: body }

@@ -1,0 +1,30 @@
+# K8 Vårplan för lagledaren – LinkedIn-dokument (PDF) / FB-karusell. Piggos grafik, inga foton. Siffror endast från 01 Core messages
+type: carousel
+format: square
+pdf: true
+output: out/K8-varplan
+slides:
+  - background: { color: purple }
+    texts:
+      - { text: "Vårens försäljning", style: headline }
+      - { text: "En plan för dig som håller i klassens eller lagets kassa", style: body }
+  - texts:
+      - { text: "Januari", style: pill }
+      - { text: "Bestäm vad pengarna ska gå till", style: title }
+      - { text: "Klassresa, cup, läger eller studenten – ett tydligt mål gör det lättare att sälja.", style: body }
+  - texts:
+      - { text: "Februari", style: pill }
+      - { text: "Starta försäljningen", style: title }
+      - { text: "En vuxen med BankID startar. Ingen startkostnad och inga minimikrav.", style: body }
+  - texts:
+      - { text: "Mars", style: pill }
+      - { text: "Alla säljare delar sin webbshop", style: title }
+      - { text: "Kunderna swishar och pengarna går direkt till gruppens konto.", style: body }
+  - texts:
+      - { text: "Före resan eller cupen", style: pill }
+      - { text: "Pengarna finns redan", style: title }
+      - { text: "Osålda produkter beställs aldrig, så ni lägger aldrig ut något.", style: body }
+  - endcard: true
+    texts:
+      - { text: "Upp till 50 % till kassan", style: title }
+      - { text: "4,6 av 5 på Trustpilot", style: body }
