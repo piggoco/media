@@ -1,0 +1,34 @@
+# 2027-W01-02 · TikTok · K6 Datumlista att spara (Kandidat → Test, post 1) · högskoleprovet 7–14/1 och 10/4 kontrollerat su.se + uu.se 2/1. Sportlov utan veckonummer (gymnasiets lov varierar)
+type: carousel
+format: reel
+native: true
+output: out/W01/2027-W01-02-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    texts:
+      - { text: "Datum du inte får missa i vår", size: 1.7 }
+      - { text: "spara så du har dem", size: 1.2 }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg" }
+    texts:
+      - { text: "7–14 januari", size: 1.5 }
+      - { text: "Anmälan till högskoleprovet", size: 1.2 }
+  - background: { image: "media:bakgrund/idrottshall-tom.jpg" }
+    texts:
+      - { text: "Februari–mars", size: 1.5 }
+      - { text: "Sportlov, kolla din kommun", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "10 april", size: 1.5 }
+      - { text: "Högskoleprovet", size: 1.2 }
+  - background: { image: "media:bakgrund/konfetti-farg.jpg" }
+    texts:
+      - { text: "Juni", size: 1.5 }
+      - { text: "Studenten. Kolla din skolas datum", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "Vilket datum saknas?", size: 1.8 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: body }

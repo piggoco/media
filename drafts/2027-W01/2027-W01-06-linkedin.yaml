@@ -1,0 +1,30 @@
+# 2027-W01-06 · LinkedIn-dokument (PDF) · K8 Vårplan för lagledaren (Kandidat → Test, post 1) · Piggos grafik, siffror endast från 01
+type: carousel
+format: square
+pdf: true
+output: out/W01/2027-W01-06-linkedin
+slides:
+  - background: { color: purple }
+    texts:
+      - { text: "Vårens försäljning", style: headline }
+      - { text: "En plan för dig som håller i klassens eller lagets kassa", style: body }
+  - texts:
+      - { text: "Januari", style: pill }
+      - { text: "Bestäm vad pengarna ska gå till", style: title }
+      - { text: "Klassresa, cup, läger eller studenten – ett tydligt mål gör det lättare att sälja.", style: body }
+  - texts:
+      - { text: "Februari", style: pill }
+      - { text: "Starta försäljningen", style: title }
+      - { text: "En vuxen med BankID startar. Ingen startkostnad och inga minimikrav.", style: body }
+  - texts:
+      - { text: "Mars", style: pill }
+      - { text: "Alla säljare delar sin webbshop", style: title }
+      - { text: "Kunderna swishar och pengarna går direkt till gruppens konto.", style: body }
+  - texts:
+      - { text: "Före resan eller cupen", style: pill }
+      - { text: "Pengarna finns redan", style: title }
+      - { text: "Osålda produkter beställs aldrig, så ni lägger aldrig ut något.", style: body }
+  - endcard: true
+    texts:
+      - { text: "Upp till 50 % till kassan", style: title }
+      - { text: "4,6 av 5 på Trustpilot", style: body }

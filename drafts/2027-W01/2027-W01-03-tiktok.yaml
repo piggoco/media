@@ -1,0 +1,33 @@
+# 2027-W01-03 · TikTok · K7 Klassens vårlista (Kandidat → Test, post 1) · veckans tidsaktuella idé (januari, vision board-trenden) · hookbild bytt från ballong-vit (otydlig) till anteckningsbok
+type: carousel
+format: reel
+native: true
+output: out/W01/2027-W01-03-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    texts:
+      - { text: "POV: klassens vision board för våren", size: 1.7 }
+  - background: { image: "media:bakgrund/buss-interior.jpg" }
+    texts:
+      - { text: "1. Klassresan", size: 1.5 }
+      - { text: "alla kommer med", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "2. Klara sista provveckan", size: 1.5 }
+      - { text: "utan att tappa det", size: 1.2 }
+  - background: { image: "media:bakgrund/ljusslinga-gata-sommar.jpg" }
+    texts:
+      - { text: "3. Studentflaket", size: 1.5 }
+      - { text: "bokat i tid den här gången", size: 1.2 }
+  - background: { image: "media:bakgrund/spargris-rosa-mork.jpg", position: 0.40 }
+    texts:
+      - { text: "4. En full studentkassa", size: 1.5 }
+      - { text: "innan maj", size: 1.2 }
+  - background: { image: "media:bakgrund/konfetti-farg.jpg" }
+    texts:
+      - { text: "Vilken är viktigast för er?", size: 1.8 }
+  - endcard: true
+    texts:
+      - { text: "Nummer 4 löser sig", style: title }
+      - { text: "Fyll kassan med Piggo", style: body }

@@ -1,0 +1,34 @@
+# 2027-W01-04 · TikTok · Studietips (Test på TikTok, post 3, POV-hook) · sista lovhelgen före vårterminen. Inga personer i bild.
+type: carousel
+format: reel
+native: true
+output: out/W01/2027-W01-04-tiktok
+sound: auto
+slides:
+  - background: { image: "media:bakgrund/skrivbord-kvall-bocker.jpg" }
+    texts:
+      - { text: "POV: lovet är nästan slut och du har inte öppnat en bok", size: 1.7 }
+  - background: { image: "media:bakgrund/obaddad-sang.jpg" }
+    texts:
+      - { text: "1. Vänd tillbaka dygnet i tid", size: 1.5 }
+      - { text: "Gå upp lite tidigare redan nu", size: 1.2 }
+  - background: { image: "media:bakgrund/mobil-skrivbord-tra.jpg" }
+    texts:
+      - { text: "2. Kolla schemat och provdatumen", size: 1.5 }
+      - { text: "Då slipper du överraskningar", size: 1.2 }
+  - background: { image: "media:bakgrund/bokstapel-vit.jpg" }
+    texts:
+      - { text: "3. Välj ett enda ämne", size: 1.5 }
+      - { text: "Det du oroar dig mest för i vår", size: 1.2 }
+  - background: { image: "media:bakgrund/skrivbordslampa-anteckningar.jpg" }
+    texts:
+      - { text: "4. Sätt en timer på 25 minuter", size: 1.5 }
+      - { text: "Lägg mobilen i ett annat rum", size: 1.2 }
+  - background: { image: "media:bakgrund/anteckningsbok-penna-tra.jpg" }
+    texts:
+      - { text: "Spara till söndagsångesten", size: 1.6 }
+      - { text: "Vilket ämne börjar du med?", size: 1.2 }
+  - endcard: true
+    texts:
+      - { text: "Studentkassan tom?", style: title }
+      - { text: "Fyll den med Piggo", style: pill }
